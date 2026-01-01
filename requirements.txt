@@ -1,0 +1,10 @@
+# Automated Drug Discovery Pipeline
+# Author: Pranay M.
+
+ollama>=0.3.0
+rich>=13.0.0
+prompt_toolkit>=3.0.0
+pyyaml>=6.0
+numpy>=1.24.0
+pandas>=2.0.0
+rdkit>=2023.3.1
